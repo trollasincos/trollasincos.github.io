@@ -39,14 +39,14 @@
     "status": "Published",
     "content": "<p>🚀 Our system is based on LineageOS. We were developing our system based on LineageOS 23.2 (Android 16), but a new version of Android has been released in the past few days. Therefore, we're leaving Android 16 behind and starting from scratch with Android 17.</p>"
   },
-      {
-    "id": "202612120-001",
-    "title": "The first BETA build for Trollas. Inc. OS is available",
-    "description": "The first BETA build for Trollas. Inc. OS is available.",
-    "date": "2026-12-20",
-    "category": "Announcements",
-    "image": "",
-    "status": "Published",
-    "content": "The first BETA build of Trollas. Inc. OS is available for the Redmi Note 8, based on Android 17. <br> Info: <br> Model: Redmi Note 8 / ginkgo <br> Trollas. Inc. OS Version: 17 <br> Trollas. Inc. UI Version: 1 <br> Build: BETA.OS17.UI1.2026.12.20. <br> <a href="https://github.com/trollasincos/ginkgo/">click here</a>"
+  {
+  "id": "20261220-001",
+  "title": "The first BETA build for Trollas. Inc. OS is available",
+  "description": "Download the first BETA build of Trollas. Inc. OS based on Android 17 for the Redmi Note 8 (ginkgo).",
+  "date": "2026-12-20",
+  "category": "Announcements",
+  "image": "",
+  "status": "Published",
+  "content": "<p>The first BETA build of Trollas. Inc. OS is available for the Redmi Note 8, based on Android 17.</p><p><strong>Build Info:</strong><br>Model: Redmi Note 8 (ginkgo)<br>Trollas. Inc. OS Version: 17<br>Trollas. Inc. UI Version: 1<br>Build: BETA.OS17.UI1.2026.12.20</p><p><a href=\"https://github.com/trollasincos/ginkgo/\">Download on GitHub</a></p>"
   }
 ]
